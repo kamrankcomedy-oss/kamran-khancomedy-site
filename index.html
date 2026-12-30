@@ -68,6 +68,10 @@ header nav.open{display:flex;flex-direction:column;align-items:center;gap:.6rem}
 .slides{aspect-ratio:auto;height:90vh}
 .slides div{border-radius:0}
 @media(max-width:600px){.slides{height:80vh;height:80svh}}</style>
+<style>@media(min-width:900px){.hero{display:grid;grid-template-columns:58% 42%;align-items:center}
+.hero .stage{margin:1rem 0 0}
+.hero .slides{-webkit-mask-image:linear-gradient(to right,#000 65%,transparent);mask-image:linear-gradient(to right,#000 65%,transparent)}
+.hero .shows{background:transparent;padding:2rem 1rem}}</style>
 </head>
 <body>
 <header class="w">
@@ -76,6 +80,7 @@ header nav.open{display:flex;flex-direction:column;align-items:center;gap:.6rem}
 <nav><a href="#shows">Shows</a><a href="#about">About</a><a href="#media">Media Appearances</a><a href="#clips">Clips</a><a href="#social">Social Media</a><a href="#book">Book Me</a></nav>
 
 </header>
+<div class="hero">
 <div class="stage">
 <div class="title"><p>Stand-up comedian. Jokes about family, work and decisions that seemed fine at the time.</p></div>
 <div class="slides" id="slides" aria-label="Photo slideshow">
@@ -107,6 +112,7 @@ header nav.open{display:flex;flex-direction:column;align-items:center;gap:.6rem}
 <li><b>Mar 12</b><span>Placeholder Lounge, Another City</span><a class="btn" href="#book">Get tickets</a></li>
 </ul>
 </div></section>
+</div>
 <section class="w" id="about"><h2>About</h2>
 <p>Replace this with your story in three or four sentences: where you started, what you joke about, and any festivals, TV spots or podcasts you’ve done.</p></section>
 <section class="w" id="media"><h2>Media appearances</h2>
